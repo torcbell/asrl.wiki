@@ -1,0 +1,30 @@
+'''Rhonda Roland Shearer''' (born 1954 in Aurora, Illinois)<ref name="MutualArt">{{cite web |title=Rhonda Roland Shearer |url=https://www.mutualart.com/Artist/Rhonda-Roland--Shearer/9A811408A1352865/AuctionResults |publisher=MutualArt |access-date=16 July 2025}}</ref> is an American artist, scholar, journalist, and researcher. She is co-founder and director of the [[Art Science Research Laboratory]] (ASRL) in New York,<ref name="iMedia">{{cite web |title=About ASR Lab |url=https://www.imediaethics.org/about-us/asr-lab/ |publisher=iMediaEthics |access-date=16 July 2025}}</ref> and was a Visiting Fellow at the associate of the Harvard University Department of Psychology.<ref name="iMedia"/>
+
+==Early life and education==
+Shearer was born in 1954 in Aurora, Illinois.<ref name="MutualArt"/>
+
+==Career and research==
+<ref>{{cite journal |last=Shearer |first=R. R. |year=1997 |title=Review of Ecofeminism; Ecofeminism and the Sacred; Ecofeminism, Women, Animals, Nature; Women, the Environment and Sustainable Development: Towards a Theoretical Synthesis |journal=Signs |volume=22 |issue=2 |pages=496–501 |url=http://www.jstor.org/stable/3175296}}</ref> 
+<ref>{{cite paper |last=Shearer |first=Rhonda Roland |year=1997 |title=Marcel Duchamp’s impossible bed and other ‘not’ readymade objects: a possible route of influence from art to science |work=Art & Academe Eleventh Annual Conference}}</ref>
+
+In January 1997 she revealed the mathematical roots of Duchamp’s found-objects in “Poincaré’s Fuschian Functions: The Source for Duchamp’s Readymades Revealed,” published in ''Science News''.<ref name="ShearerPoincare">{{cite journal |last=Shearer |first=Rhonda Roland |year=1997 |title=Poincaré’s Fuschian Functions: The Source for Duchamp’s Readymades Revealed |journal=Science News |volume=157}}</ref>
+
+==Marcel Duchamp studies==
+Shearer has led forensic investigations into Marcel Duchamp’s art. She has showed that Duchamp’s famed ''L.H.O.O.Q.'' (1919) was a photomontage combining his own face with Leonardo’s Mona Lisa, not merely a penciled moustache.<ref>{{cite magazine |last=Weschler |first=Lawrence |date=11 March 1999 |title=Culturebox: Arts, entertainment, and more |magazine=Slate}}</ref> Partnering with Stephen Jay Gould, she co-authored the typescript “Boats and Deckchairs” (1999), dissecting the hidden scientific dimensions of Duchamp’s studio photographs.<ref name="BoatsDeckchairs">Philadelphia Museum of Art, Marcel Duchamp Research Collection, Box 4 Folder 20, MDR_B004_F020_001</ref>
+
+In 2000 she published “Duchamp Bottles Belle Greene: Just Desserts For His Canning” in ''Tout-Fait'', demonstrating that Duchamp’s 1921 ''Belle Haleine: Eau de Voilette'' repurposed a peach-tinted perfume bottle—washed clear, re-tinted green—as a layered pun on Belle da Costa Greene, J.P. Morgan’s librarian, using deliberate color alteration and linguistic reversals. Her analysis sparked debate among scholars such as Arturo Schwarz and Ulf Linde.<ref name="Garner2000">{{cite journal |last=Garner |first=Bonnie Jean |year=2000 |title=Duchamp Bottles Belle Greene: Just Desserts For His Canning |journal=Tout-Fait |publisher=Art Science Research Laboratory |access-date=16 July 2025}}</ref><ref name="Gould2000">{{cite journal |last=Gould |first=Stephen Jay |year=2000 |title=From the Bitter Negro Pun to the Beautiful Breath Bottle |journal=Tout-Fait |publisher=Art Science Research Laboratory |access-date=16 July 2025}}</ref>
+
+==Art Science Research Laboratory and iMediaEthics==
+In 1998 Shearer and Gould founded ASRL to promote interdisciplinary scholarship in art, science, and technology.<ref name="iMedia"/> In 2007 ASRL launched ''iMediaEthics'', with Shearer as editor-in-chief; the site won a 2012 Mirror Award for its coverage of media accuracy.<ref>{{cite web |title=Mirror Awards 2012 Winners |url=https://mirrorawards.syr.edu/2012-winners |publisher=S.I. Newhouse School of Public Communications, Syracuse University |date=2012 |access-date=16 July 2025}}</ref>
+
+==Selected publications==
+* Shearer, R. R. (1997). Review of *Ecofeminism*… ''Signs'', 22(2): 496–501.<ref name="SignsReview">{{cite journal |last=Shearer |first=R. R. |year=1997 |title=Review of Ecofeminism; Ecofeminism and the Sacred; Ecofeminism, Women, Animals, Nature; Women, the Environment and Sustainable Development: Towards a Theoretical Synthesis |journal=Signs |volume=22 |issue=2 |pages=496–501 |url=http://www.jstor.org/stable/3175296}}</ref>  
+* Shearer, Rhonda Roland. (1997). “Coffee Mates”, ''The Sciences'', March–April 1997.<ref>{{cite journal |last=Shearer |first=Rhonda Roland |year=1997 |title=Coffee Mates |journal=The Sciences |date=March–April 1997}}</ref>  
+* Shearer, R. Roland. (1997). “Marcel Duchamp’s impossible bed…”, Art & Academe conference paper.<ref>{{cite paper |last=Shearer |first=Rhonda Roland |year=1997 |title=Marcel Duchamp’s impossible bed and other ‘not’ readymade objects: a possible route of influence from art to science |work=Art & Academe Eleventh Annual Conference}}</ref>  
+* Shearer, Rhonda Roland. (1997). “Poincaré’s Fuschian Functions …”, ''Science News'', 157.<ref name="ShearerPoincare"/>  
+* Gould, Stephen Jay & Shearer, Rhonda Roland. (1999). “Boats and Deckchairs”, Typescript.<ref name="BoatsDeckchairs"/>  
+* Garner, Bonnie Jean. (2000). “Duchamp Bottles Belle Greene…”, ''Tout-Fait''.<ref name="Garner2000"/>  
+* Gould, Stephen Jay. (2000). “From the Bitter Negro Pun…”, ''Tout-Fait''.<ref name="Gould2000"/>
+
+==References==
+<references/>
