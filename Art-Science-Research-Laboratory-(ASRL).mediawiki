@@ -1,10 +1,9 @@
-Art Science Research Laboratory (ASRL) is a New York-based, not-for-profit organization committed to interdisciplinary research, advocacy, and education in fine art and investigative media. Founded in 1998 by artist [[Rhonda Roland Shearer]] and the late paleontologist and evolutionary biologist [[Stephen Jay Gould]], ASRL provides resources for interdisciplinary scholarship and collaboration among art historians, scientists, artists, designers, and programmers. Its foundational project centers on the life and work of French-American artist [[Marcel Duchamp]] with attention to the integration of mathematics, optics, and perceptual theory into conceptual art. ASRL maintains one of the largest private collections of Duchamp-related artworks and archival materials, available to scholars, students, and the public.
+Art Science Research Laboratory (ASRL) is a New York-based, not-for-profit organization committed to interdisciplinary research, advocacy, and education through research, collections research and publishing. <ref>{{cite web |title=Art Science Research Laboratory |url=https://www.guidestar.org/profile/13-4012474 |publisher=GuideStar |access-date=16 July 2025}}</ref><ref>{{cite web |title=Art Science Research Laboratory |url=https://fconline.foundationcenter.org/fdo-grantmaker-profile/?collection=grantmakers&activity=result&key=3691030 |publisher=Foundation Center |access-date=16 July 2025}}</ref> Founded in 1998 by artist [[Rhonda Roland Shearer]] and the late paleontologist and evolutionary biologist [[Stephen Jay Gould]], ASRL provides resources for interdisciplinary scholarship and collaboration among art historians, scientists, artists, designers, and programmers. Its foundational project centers on the life and work of French-American artist [[Marcel Duchamp]] with attention to the integration of mathematics, optics, and perceptual theory into conceptual art. ASRL maintains one of the largest private collections of Duchamp-related artworks and archival materials, available to scholars, students, and the public.
 
 
 == Tout-Fait: The Marcel Duchamp Studies Online Journal ==
 
 ASRL's foundational project centers on the life and work of French-American artist [[Marcel Duchamp]] with attention to the integration of scientific method into conceptual art. In November 1999, Shearer organized "The Method of Understanding Art and Science: The Case of Duchamp and Poincaré," a prominent symposium at Harvard University exploring Duchamp's connections to mathematician Henri Poincaré. Since its launch in December 1999, Tout-fait has been recognized internationally as a leading resource for Duchamp scholarship by institutions such as the [[BBC]], the [[New York Times]], [[Leonardo Digital Review]], and [[AICA-USA]].
-
 
 == Stephen Jay Gould Archives ==
 
@@ -13,7 +12,7 @@ ASRL collaborates with [[Stanford University Library]] to develop the [[Stephen 
 
 ==Journalism Ethics==
 
-In response to the September 11, 2001 terrorist attacks, Rhonda Roland Shearer initiated the [[WTC Ground Zero Relief Project]] to support rescue and recovery workers at [[Ground Zero]], providing essential tools, equipment, and supplies until July 2002. ASRL expanded its efforts through the [[WTC Living History Project]] and [[Journalism Ethics]] Studies, scrutinizing media coverage and historical documentation of the 9/11 aftermath. These initiatives promote rigorous, fact-based journalism by employing scientific methodologies.
+In response to the September 11, 2001 terrorist attacks, Rhonda Roland Shearer initiated the [[WTC Ground Zero Relief Project]] to support rescue and recovery workers at [[Ground Zero]], providing essential tools, equipment, and supplies until July 2002. ASRL expanded its efforts through the [[WTC Living History Project]] and [[Journalism Ethics]] Studies, scrutinizing media coverage and historical documentation of the 9/11 aftermath. These initiatives promote rigorous, fact-based journalism by employing scientific methodologies.<ref>{{cite web |title=About ASR Lab |url=https://www.imediaethics.org/about-us/asr-lab/ |publisher=iMediaEthics |access-date=16 July 2025}}</ref>
 
 == iMedia Ethics ==
 
@@ -42,7 +41,11 @@ imediaethncs.org and its contributors have received multiple awards and nominati
 
 Trustees include Jade S. Allen. Prominent past board members include Stephen Jay Gould and Ronald R. Spadafora.
 
-== References ==
-
 ==References==
 <references/>
+
+==External links==
+
+[https://www.guidestar.org/profile/13-4012474 GuideStar profile for Art Science Research Laboratory]
+[https://fconline.foundationcenter.org/fdo-grantmaker-profile/?collection=grantmakers&activity=result&key=3691030 Foundation Center Grantmaker Profile]
+[https://www.imediaethics.org/about-us/asr-lab/ ASRL on iMediaEthics]
