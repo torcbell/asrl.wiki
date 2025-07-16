@@ -1,13 +1,27 @@
-Art Science Research Laboratory (ASRL) is a New York-based, not-for-profit organization committed to interdisciplinary research, advocacy, and education through research, collections research and publishing. <ref>{{cite web |title=Art Science Research Laboratory |url=https://www.guidestar.org/profile/13-4012474 |publisher=GuideStar |access-date=16 July 2025}}</ref><ref>{{cite web |title=Art Science Research Laboratory |url=https://fconline.foundationcenter.org/fdo-grantmaker-profile/?collection=grantmakers&activity=result&key=3691030 |publisher=Foundation Center |access-date=16 July 2025}}</ref> Founded in 1998 by artist [[Rhonda Roland Shearer]] and the late paleontologist and evolutionary biologist [[Stephen Jay Gould]], ASRL provides resources for interdisciplinary scholarship and collaboration among art historians, scientists, artists, designers, and programmers. Its foundational project centers on the life and work of French-American artist [[Marcel Duchamp]] with attention to the integration of mathematics, optics, and perceptual theory into conceptual art. ASRL maintains one of the largest private collections of Duchamp-related artworks and archival materials, available to scholars, students, and the public.
+Art Science Research Laboratory (ASRL) is a New York-based, not-for-profit organization committed to interdisciplinary research, advocacy, and education through research, collections research and publishing. Founded in 1998 by artist [[Rhonda Roland Shearer]] and the late paleontologist and evolutionary biologist [[Stephen Jay Gould]], ASRL provides resources for interdisciplinary scholarship and collaboration among art historians, scientists, artists, designers, and programmers. Its foundational project centers on the life and work of French-American artist [[Marcel Duchamp]] with attention to the integration of mathematics, optics, and perceptual theory into conceptual art. ASRL maintains one of the largest private collections of Duchamp-related artworks and archival materials, available to scholars, students, and the public.
+
+* [https://www.toutfait.com/art-science-research-laboratory-publisher-and-other-online-projects/ "Art Science Research Laboratory, Publisher, and Other Online Projects"], ''Tout-Fait''. Retrieved July 16, 2025.
+
+* [https://fconline.foundationcenter.org/fdo-grantmaker-profile/?collection=grantmakers&activity=result&key=3691030/ "Guide Star"] ''Guide Star''. Retrieved 16 July 2025.
+
+* [https://www.guidestar.org/profile/13-4012474/ "Foundation Center"]. Retrieved 16 July 2025.
+
+In 1999, ASRL co-organized an academic symposium titled The Method of Understanding Art and Science: The Case of Duchamp and Poincaré at Harvard University's Science Center, examining the intersection of Duchamp’s work and the ideas of French mathematician Henri Poincaré. That same year, ASRL launched Tout-Fait: The Marcel Duchamp Studies Online Journal, the first peer-reviewed journal focused on Duchamp. The journal has since received recommendations from the BBC, The New York Times, Leonardo Digital Reviews, and AICA-USA (the U.S. section of the International Association of Art Critics). ASRL also houses the largest private collection of Duchamp-related works and ephemera, which it offers to scholars and the public without charge.
+
+
 
 
 == Tout-Fait: The Marcel Duchamp Studies Online Journal ==
 
-ASRL's foundational project centers on the life and work of French-American artist [[Marcel Duchamp]] with attention to the integration of scientific method into conceptual art. In November 1999, Shearer organized "The Method of Understanding Art and Science: The Case of Duchamp and Poincaré," a prominent symposium at Harvard University exploring Duchamp's connections to mathematician Henri Poincaré. Since its launch in December 1999, Tout-fait has been recognized internationally as a leading resource for Duchamp scholarship by institutions such as the [[BBC]], the [[New York Times]], [[Leonardo Digital Review]], and [[AICA-USA]].
+ASRL’s foundational initiative centers on the work of French-American artist Marcel Duchamp (1887–1968), whose art often integrated mathematics, optics, and perceptual theory. 
+
+This project explores Duchamp’s use of mental puzzles and mathematical structures as central features of his art.
+
+In November 1999, Shearer organized "The Method of Understanding Art and Science: The Case of Duchamp and Poincaré," a prominent symposium at Harvard University exploring Duchamp's connections to mathematician Henri Poincaré. Since its launch in December 1999, Tout-fait has been recognized internationally as a leading resource for Duchamp scholarship by institutions such as the [[BBC]], the [[New York Times]], [[Leonardo Digital Review]], and [[AICA-USA]].
 
 == Stephen Jay Gould Archives ==
 
-ASRL collaborates with [[Stanford University Library]] to develop the [[Stephen Jay Gould Archive]], digitizing and preserving Gould’s extensive personal library and manuscripts, making them widely accessible online.
+ASRL collaborates with [[Stanford University Library]] to develop the [[Stephen Jay Gould Archive]], digitizing and preserving Gould’s extensive personal library and manuscripts, making them widely accessible online. 
 
 
 ==Journalism Ethics==
@@ -35,6 +49,7 @@ imediaethncs.org and its contributors have received multiple awards and nominati
 ** 2012 – Finalist, Best Investigative/Enterprise Feature on a Website with under 1 million unique monthly visitors.<ref>{{cite web |title=Editor & Publisher EPPY Awards 2012 Finalists |url=https://www.editorandpublisher.com/eppy-awards/2012-finalists |publisher=Editor & Publisher |access-date=14 July 2025}}</ref>
 '''Mirror Awards (Syracuse University Newhouse School of Public Communications)'''
 ** 2012 – Winner, Best Single Article, Digital Media (report on a double standard in photojournalism).<ref>{{cite news |title=Mirror Awards 2012 Winners |newspaper=Syracuse University Newhouse School of Public Communications |date=2012 |url=https://mirrorawards.syr.edu/2012-winners |access-date=14 July 2025}}</ref>
+
 
 
 == People ==
