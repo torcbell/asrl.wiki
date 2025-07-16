@@ -1,12 +1,3 @@
-Poincaré’s Fuschian Functions: The Source for Duchamp’s Readymades Revealed (typescript, Jan 7 1997)
-Marcel Duchamp’s Impossible Bed and Other “Not” Readymade Objects: A Possible Route of Influence from Art to Science (conference paper, 1997)
-Boats and Deckchairs co-authored with Stephen Jay Gould (typescript, 1999)
-Copy of Ivars Peterson’s “An Artist’s Timely Riddles: Deploying Scientific Methods to Understand a Dada Artist’s Provocative Creations” in Science News (Jan 1 2000)
-Press clippings on Shearer’s “L.H.O.O.Q.” theory, including mention of an “authentic Mona Lisa playing card” (Box 239, Folder 15; 1999)
-Project proposal and symposium poster for ASRL events (Box 239, Folder 14; 1999)
-General folder of Shearer materials across 1997–1998 (Box 239, Folder 13)
-
-
 '''Rhonda Roland Shearer''' (born 1954 in Aurora, Illinois)<ref name="MutualArt">{{cite web |title=Rhonda Roland Shearer |url=https://www.mutualart.com/Artist/Rhonda-Roland--Shearer/9A811408A1352865/AuctionResults |publisher=MutualArt |access-date=16 July 2025}}</ref> is an American artist, scholar, journalist, and researcher. She is co-founder and director of the [[Art Science Research Laboratory]] (ASRL) in New York,<ref name="iMedia">{{cite web |title=About ASR Lab |url=https://www.imediaethics.org/about-us/asr-lab/ |publisher=iMediaEthics |access-date=16 July 2025}}</ref> and was a Visiting Fellow at the Harvard University Department of Psychology.<ref name="iMedia"/>
 
 ==Early life and education==
@@ -37,13 +28,16 @@ In 1998 Shearer and Gould founded ASRL to promote interdisciplinary scholarship 
 <ref>{{cite web |last=Karr |first=Rick |title=Stephen Jay Gould and Marcel Duchamp |url=https://www.npr.org/2002/05/30/1144186/stephen-jay-gould-and-marcel-duchamp |publisher=NPR |date=30 May 2002 |access-date=16 July 2025}}</ref>
 
 ==Selected publications==
-* Shearer, R. R. (1997). Review of *Ecofeminism*… ''Signs'', 22(2): 496–501.<ref name="SignsReview">{{cite journal |last=Shearer |first=R. R. |year=1997 |title=Review of Ecofeminism; Ecofeminism and the Sacred; Ecofeminism, Women, Animals, Nature; Women, the Environment and Sustainable Development: Towards a Theoretical Synthesis |journal=Signs |volume=22 |issue=2 |pages=496–501 |url=http://www.jstor.org/stable/3175296}}</ref>  
-* Shearer, Rhonda Roland. (1997). “Coffee Mates”, ''The Sciences'', March–April 1997.<ref>{{cite journal |last=Shearer |first=Rhonda Roland |year=1997 |title=Coffee Mates |journal=The Sciences |date=March–April 1997}}</ref>  
-* Shearer, R. Roland. (1997). “Marcel Duchamp’s impossible bed…”, Art & Academe conference paper.<ref>{{cite paper |last=Shearer |first=Rhonda Roland |year=1997 |title=Marcel Duchamp’s impossible bed and other ‘not’ readymade objects: a possible route of influence from art to science |work=Art & Academe Eleventh Annual Conference}}</ref>  
-* Shearer, Rhonda Roland. (1997). “Poincaré’s Fuschian Functions …”, ''Science News'', 157.<ref name="ShearerPoincare"/>  
-* Gould, Stephen Jay & Shearer, Rhonda Roland. (1999). “Boats and Deckchairs”, Typescript.<ref name="BoatsDeckchairs"/>  
-* Garner, Bonnie Jean. (2000). “Duchamp Bottles Belle Greene…”, ''Tout-Fait''.<ref name="Garner2000"/>  
-* Gould, Stephen Jay. (2000). “From the Bitter Negro Pun…”, ''Tout-Fait''.<ref name="Gould2000"/>
+
+==Uncategorized==
+Poincaré’s Fuschian Functions: The Source for Duchamp’s Readymades Revealed (typescript, Jan 7 1997)
+Marcel Duchamp’s Impossible Bed and Other “Not” Readymade Objects: A Possible Route of Influence from Art to Science (conference paper, 1997)
+Boats and Deckchairs co-authored with Stephen Jay Gould (typescript, 1999)
+Copy of Ivars Peterson’s “An Artist’s Timely Riddles: Deploying Scientific Methods to Understand a Dada Artist’s Provocative Creations” in Science News (Jan 1 2000)
+Press clippings on Shearer’s “L.H.O.O.Q.” theory, including mention of an “authentic Mona Lisa playing card” (Box 239, Folder 15; 1999)
+Project proposal and symposium poster for ASRL events (Box 239, Folder 14; 1999)
+General folder of Shearer materials across 1997–1998 (Box 239, Folder 13)
+
 
 ==References==
 <references/>
